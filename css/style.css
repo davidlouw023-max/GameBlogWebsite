@@ -1,0 +1,8 @@
+
+body{font-family:Arial,sans-serif;background:#0b0b0b;color:white;margin:0}
+nav{background:#111;padding:15px}
+nav a{color:#3ea6ff;margin-right:15px;text-decoration:none}
+.hero{padding:60px;text-align:center;background:linear-gradient(90deg,#000,#003366)}
+.card{background:#151515;margin:15px;padding:15px;border-radius:10px}
+button{background:#0066ff;color:white;border:none;padding:10px 15px}
+input,textarea{width:80%;padding:10px;margin:10px}
